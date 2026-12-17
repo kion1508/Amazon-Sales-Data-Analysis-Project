@@ -65,4 +65,4 @@ Recommendations should address opportunities identified through the analysis, su
 ## Conclusion
 This project demonstrates the use of SQL for data exploration, cleaning and business-focused analysis. It highlights how structured querying can help uncover useful patterns in sales data and translate them into actionable business insights.
 
-**Author:** [Your Name]
+**Author:** [Olajire Habib Eniola] a.k.a [Kion Surge]
